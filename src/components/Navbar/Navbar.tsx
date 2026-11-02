@@ -3,7 +3,7 @@
 import { useState } from "react"
 import { Menu, X } from "lucide-react"
 
-import logo from "../../assets/images/logo-white.png"
+import logo from "../../assets/images/logo-DevCourses.png"
 import Button from "../Button/Button"
 import Input from "../Input/Input"
 

@@ -2,7 +2,7 @@
 import Navbar from "../../components/Navbar/Navbar"
 import FeaturedCourses from "../../components/Sections/FeaturedCourses/FeaturedCourses"
 import Hero from "../../components/Sections/Hero/Hero"
-import WyDevCurses from "../../components/Sections/WyDevCurses/WyDevCurses"
+import WyDevCurses from "../../components/Sections/WyDevCourses/WyDevCourses"
 
 /**npm install -D typescript @types/node */
 

@@ -1,14 +1,25 @@
 
-import { BookOpen, Code, GraduationCap } from "lucide-react";
+import { BookOpen, Code, GraduationCap,type LucideIcon } from "lucide-react";
 import BenefitItem from "./BenefitItem";
 import ex from "../../../assets/images/etapasDevCurses.png"
 
 
-function WyDevCurses(){
 
-    const livro= <BookOpen size={24}/>;
-    const code= <Code size={24}/>;
-    const graduacao= <GraduationCap size={24}/>;
+
+type Benefit = {
+    title: string;
+    description: string;
+    icon: LucideIcon;
+}
+
+const benefits:Benefit[]=[
+    {title: "Aprendizagem prática", description: "Desenvolver competências aplicando o conhecimento em projetos.", icon: Code},
+    {title: "Estuda ao teu ritmo", description: "Aprender de acordo com a própria disponibilidade.", icon: GraduationCap},
+    {title: "Cursos e livros", description: "Encontrar diferentes recursos de aprendizagem na mesma plataforma.", icon: BookOpen}
+]
+
+function WyDevCourses(){
+
 
     return(
         <section className=" pb-16 md:pb-20">
@@ -31,27 +42,15 @@ function WyDevCurses(){
                             <p className="text-text-secundary text-base">Encontre cursos e livros para desenvolver as tuas competências com recursos práticos que te ajudam a aprender programação e a transformar conhecimento em projetos reais.</p>                       
                        </div>
 
-                           <img src={ex} alt="" />
+                           <img src={ex} alt="Área de programação" />
                    </div>
                    {/**Lista de vantagens */}
                    <ul className="grid  grid-cols-1 md:grid-cols-2 gap-6">
                     
-                       <BenefitItem
-                       title={"Aprendizagem prática"}
-                       description={"Desenvolver competências aplicando o conhecimento em projetos."}
-                       icon={code}
-                       />
-
-                       <BenefitItem
-                       title={"Estuda ao teu ritmo"}
-                       description={"Aprender de acordo com a própria disponibilidade."}
-                       icon={graduacao}
-                       />
-                       <BenefitItem
-                       title={"Cursos e livros"}
-                       description={"Encontrar diferentes recursos de aprendizagem na mesma plataforma."}
-                       icon={livro}
-                       />
+                       {benefits.map(({icon:Icon, ...benefit})=>(<BenefitItem
+                      key={benefit.title} {...benefit}
+                       icon={<Icon size={24} />}
+                       />))}
 
 
                    </ul>
@@ -62,4 +61,4 @@ function WyDevCurses(){
     )
 }
 
-export default WyDevCurses;
+export default WyDevCourses;

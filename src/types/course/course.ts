@@ -1,4 +1,4 @@
-export default interface Course{
+interface Course{
     id: string;
     title: string;
     description: string;
@@ -13,3 +13,4 @@ export default interface Course{
     category: string;
     instructor: string;
 }
+export default Course;

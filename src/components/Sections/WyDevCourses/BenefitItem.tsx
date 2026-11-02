@@ -1,4 +1,6 @@
-import type { ReactNode } from "react";
+import type { LucideIcon } from "lucide-react";
+import { ReactNode } from "react";
+
 
 
 
@@ -7,7 +9,7 @@ import type { ReactNode } from "react";
 interface BenefitItemProps{
     title: string;
     description: string;
-    icon: ReactNode /**É um tipo que representa os elementos renderizáveis, como icones jsx */
+    icon: ReactNode; /**É um tipo que representa os elementos renderizáveis, como icones jsx */
 
 }
 
