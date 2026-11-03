@@ -11,7 +11,7 @@ export default defineConfig([
     files: ['**/*.{js,jsx,ts,tsx}'],
     extends:[
       js.configs.recommended,
-      tseslint.config.recommended,
+      tseslint.configs.recommended,
       reactHooks.configs.flat.recommended,
       reactRefresh.configs.vite],
       languageOptions:{globals:globals.browser,parserOptions:{

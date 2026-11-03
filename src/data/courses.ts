@@ -312,4 +312,3 @@ export const courses: Course[] = [
 
 
 
-console.log(courses.filter(({isFeatured})=> isFeatured == true))

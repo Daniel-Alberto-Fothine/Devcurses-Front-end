@@ -11,7 +11,7 @@ interface CourseProps{
 function CourseCard(props:CourseProps){
 
   
-    const {id,imageUrl,title,
+    const {imageUrl,title,
         category,description,
         level,durationHours,
         price,currency,isFree
