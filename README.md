@@ -2,12 +2,6 @@
 
 > Uma plataforma digital dedicada à descoberta e aquisição de conteúdos educativos.
 
-![React](https://img.shields.io/badge/React-19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-8-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Em_desenvolvimento-orange?style=for-the-badge)
-
 ---
 
 ## 📖 Sobre o projeto
@@ -52,7 +46,15 @@ O desenvolvimento do DevCourses procura seguir alguns princípios fundamentais:
 
 ## 🛠️ Tecnologias utilizadas
 
-O projeto utiliza tecnologias modernas para o desenvolvimento de aplicações web.
+O DevCourses é desenvolvido com tecnologias modernas para a construção de aplicações web.
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=react,ts,vite,tailwind,nodejs,git&theme=dark" alt="React, TypeScript, Vite, Tailwind CSS, Node.js e Git"/>
+  </a>
+</p>
+
+**Principais tecnologias**
 
 | Tecnologia | Utilização |
 |---|---|
@@ -60,9 +62,12 @@ O projeto utiliza tecnologias modernas para o desenvolvimento de aplicações we
 | TypeScript 5.9 | Tipagem estática e maior previsibilidade do código. |
 | Vite 8 | Ambiente de desenvolvimento e ferramenta de construção. |
 | Tailwind CSS 4 | Estilização e composição da interface. |
-| React Router DOM 7 | Gestão da navegação e das rotas. |
-| Lucide React | Ícones utilizados na interface. |
-| ESLint | Análise estática e identificação de problemas no código. |
+
+**Ferramentas complementares**
+
+- React Router DOM 7 — Gestão da navegação e das rotas.
+- Lucide React — Biblioteca de ícones.
+- ESLint — Análise estática e qualidade do código.
 
 ## 🚧 Estado do desenvolvimento
 
@@ -92,22 +97,25 @@ Para executar o DevCourses no teu computador, precisas de ter instalado:
 
 ### 1. Clonar o repositório
 
-Obtém uma cópia do repositório GitHub e entra na pasta do projeto.
+Obtém uma cópia do projeto através do Git:
 
 ```bash
-git clone URL_DO_REPOSITORIO
-cd NOME_DA_PASTA
+git clone https://github.com/Daniel-Alberto-Fothine/Devcurses-Front-end.git
 ```
 
-### 2. Instalar as dependências
+### 2. Entrar na pasta do projeto
 
-Executa o seguinte comando na pasta onde se encontra o `package.json`:
+```bash
+cd Devcurses-Front-end
+```
+
+### 3. Instalar as dependências
 
 ```bash
 npm install
 ```
 
-### 3. Iniciar o ambiente de desenvolvimento
+### 4. Iniciar o ambiente de desenvolvimento
 
 ```bash
 npm run dev
@@ -134,4 +142,7 @@ Novas melhorias e funcionalidades serão incorporadas progressivamente, procuran
 
 ---
 
-**DevCourses** — Aprender, descobrir e evoluir.
+<p align="center">
+  <strong>DevCourses</strong><br/>
+  Aprender. Descobrir. Evoluir.
+</p>
