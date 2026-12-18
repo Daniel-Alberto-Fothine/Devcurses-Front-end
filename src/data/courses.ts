@@ -1,10 +1,6 @@
 import type Course from "../types/course/course"
 
 
-
-
-
-
 export const courses: Course[] = [
   {
     id: "course-001",
